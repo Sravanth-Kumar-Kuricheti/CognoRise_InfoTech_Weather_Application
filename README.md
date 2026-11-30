@@ -169,7 +169,7 @@ OpenWeather keys and activation status can change. If the app later reports a re
 ## Screenshots
 
 Add application screenshots to the `screenshots/` folder and include them in this README. A short screen recording is also useful for an internship presentation.
-
+## Live App : https://python-weather-application.streamlit.app/
 ## Security
 
 - Do not commit `.env`
